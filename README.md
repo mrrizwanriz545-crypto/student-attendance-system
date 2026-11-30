@@ -16,3 +16,5 @@ student-attendance-system/
 ├── .gitignore          # Git exclusion rules
 └── templates/
     └── index.html      # Single-page responsive frontend UI
+## Application Output
+![Student Attendance Management System Output](output.png)
